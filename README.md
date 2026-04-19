@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/3iqm">
+  <a href="https://github.com/Mohamed463131">
     <img src="https://img.shields.io/github/followers/3iqm?label=Followers&style=for-the-badge&color=0f172a" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=3iqm&label=Profile%20Views&style=for-the-badge&color=0f172a" />
@@ -40,7 +40,7 @@
 ```js
 const mohamed = {
   fullName: "Mohamed Arafat",
-  username: "3iqm",
+  username: "Mohamed463131",
   location: "Qena, Egypt",
   role: [
     "Full Stack Developer",
